@@ -1,0 +1,8 @@
+{
+  "name": "orisbuild-mcp",
+  "description": "Streamable HTTP MCP server for OrisBuild — discover no-signup/local-first indie web tools, find free software alternatives, and auto-submit newly built web apps with automatic badge verification.",
+  "endpoint": "https://orisbuild.com/api/mcp",
+  "transport": "streamable-http",
+  "docs": "https://orisbuild.com/mcp",
+  "tools": ["search_tools", "find_alternatives", "submit_tool", "get_badge_snippet"]
+}
